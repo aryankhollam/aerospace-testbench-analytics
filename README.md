@@ -48,6 +48,3 @@ On Windows with CPython 3.12.4, the CPU runs took **16.58 s for the fan** and **
 ## Software flow
 
 **Raw CSV → validation → run partition → causal windows → preprocessing → model or baseline → report.** The same schema and window code is used at score time. The scorer validates the sensor CSV and loads compact local artifacts, then writes timestamped predictions. Seeds and split assignments are in the results JSON files and the generated split manifests. Raw and derived data are kept in separate files under each ignored `data/` directory.
-
-[Interview preparation](INTERVIEW_PREP.md) · [CV bullets](CV_BULLETS.md) · [GitHub upload instructions](PUBLISH.md)
-
