@@ -1,0 +1,18 @@
+{
+  "thresholds": {
+    "rms": 0.677962896187326,
+    "autoencoder": 1.3073875904083252
+  },
+  "validation": {
+    "rms": {
+      "healthy_runs": 12,
+      "falsely_flagged": 1
+    },
+    "autoencoder": {
+      "healthy_runs": 12,
+      "falsely_flagged": 1
+    }
+  },
+  "target_fraction": 0.1,
+  "consecutive_windows": 3
+}

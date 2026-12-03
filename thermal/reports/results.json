@@ -1,0 +1,448 @@
+{
+  "data": "synthetic",
+  "python": "3.12.4",
+  "device": "CPU",
+  "command": "python -m thermal.cli all",
+  "seed": 3169,
+  "model": {
+    "framework": "PyTorch",
+    "version": "2.6.0+cpu",
+    "parameters": 1219,
+    "training_data": "synthetic windows"
+  },
+  "split_manifest": {
+    "data_seed": 3169,
+    "training_seed": 3169,
+    "splits": {
+      "train": [
+        "T000",
+        "T001",
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006",
+        "T007",
+        "T008",
+        "T009",
+        "T010",
+        "T011",
+        "T012",
+        "T013",
+        "T014",
+        "T015",
+        "T016",
+        "T017",
+        "T018",
+        "T019",
+        "T020",
+        "T021",
+        "T022",
+        "T023",
+        "T024",
+        "T025",
+        "T026",
+        "T027",
+        "T028",
+        "T029",
+        "T030",
+        "T031",
+        "T032",
+        "T033",
+        "T034",
+        "T035",
+        "T036",
+        "T037",
+        "T038",
+        "T039",
+        "T040",
+        "T041"
+      ],
+      "validation": [
+        "T042",
+        "T043",
+        "T044",
+        "T045",
+        "T046",
+        "T047",
+        "T048",
+        "T049",
+        "T050",
+        "T051",
+        "T052",
+        "T053"
+      ],
+      "test": [
+        "T054",
+        "T055",
+        "T056",
+        "T057",
+        "T058",
+        "T059",
+        "T060",
+        "T061",
+        "T062",
+        "T063",
+        "T064",
+        "T065",
+        "T066",
+        "T067",
+        "T068",
+        "T069"
+      ]
+    }
+  },
+  "splits": {
+    "train": {
+      "runs": 42,
+      "windows": 6716,
+      "class_counts": {
+        "idle": 2462,
+        "heat_load": 2035,
+        "forced_cooling": 2219
+      }
+    },
+    "validation": {
+      "runs": 12,
+      "windows": 1818,
+      "class_counts": {
+        "idle": 607,
+        "heat_load": 565,
+        "forced_cooling": 646
+      }
+    },
+    "test": {
+      "runs": 16,
+      "windows": 2791,
+      "class_counts": {
+        "idle": 912,
+        "heat_load": 902,
+        "forced_cooling": 977
+      }
+    }
+  },
+  "cnn_validation": {
+    "epoch": 25,
+    "macro_f1": 0.9795157220223238
+  },
+  "logistic_regression": {
+    "overall": {
+      "runs": 16,
+      "windows": 2791,
+      "macro_f1": 0.9687150455275929,
+      "per_state": {
+        "idle": {
+          "precision": 0.9536637931034483,
+          "recall": 0.9703947368421053,
+          "f1-score": 0.9619565217391305,
+          "support": 912.0
+        },
+        "heat_load": {
+          "precision": 0.9865921787709497,
+          "recall": 0.9789356984478935,
+          "f1-score": 0.9827490261547023,
+          "support": 902.0
+        },
+        "forced_cooling": {
+          "precision": 0.9659090909090909,
+          "recall": 0.9570112589559877,
+          "f1-score": 0.961439588688946,
+          "support": 977.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "idle",
+          "heat_load",
+          "forced_cooling"
+        ],
+        "rows": "true",
+        "columns": "predicted",
+        "counts": [
+          [
+            885,
+            2,
+            25
+          ],
+          [
+            11,
+            883,
+            8
+          ],
+          [
+            32,
+            10,
+            935
+          ]
+        ]
+      }
+    },
+    "near_transition": {
+      "runs": 16,
+      "windows": 510,
+      "macro_f1": 0.8750894631449265,
+      "per_state": {
+        "idle": {
+          "precision": 0.8402366863905325,
+          "recall": 0.8765432098765432,
+          "f1-score": 0.8580060422960725,
+          "support": 162.0
+        },
+        "heat_load": {
+          "precision": 0.93125,
+          "recall": 0.8869047619047619,
+          "f1-score": 0.9085365853658537,
+          "support": 168.0
+        },
+        "forced_cooling": {
+          "precision": 0.856353591160221,
+          "recall": 0.8611111111111112,
+          "f1-score": 0.8587257617728532,
+          "support": 180.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "idle",
+          "heat_load",
+          "forced_cooling"
+        ],
+        "rows": "true",
+        "columns": "predicted",
+        "counts": [
+          [
+            142,
+            2,
+            18
+          ],
+          [
+            11,
+            149,
+            8
+          ],
+          [
+            16,
+            9,
+            155
+          ]
+        ]
+      }
+    },
+    "steady": {
+      "runs": 16,
+      "windows": 2281,
+      "macro_f1": 0.9896419558711296,
+      "per_state": {
+        "idle": {
+          "precision": 0.9789196310935442,
+          "recall": 0.9906666666666667,
+          "f1-score": 0.9847581179589132,
+          "support": 750.0
+        },
+        "heat_load": {
+          "precision": 0.998639455782313,
+          "recall": 1.0,
+          "f1-score": 0.9993192648059904,
+          "support": 734.0
+        },
+        "forced_cooling": {
+          "precision": 0.9911054637865311,
+          "recall": 0.9786700125470514,
+          "f1-score": 0.9848484848484849,
+          "support": 797.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "idle",
+          "heat_load",
+          "forced_cooling"
+        ],
+        "rows": "true",
+        "columns": "predicted",
+        "counts": [
+          [
+            743,
+            0,
+            7
+          ],
+          [
+            0,
+            734,
+            0
+          ],
+          [
+            16,
+            1,
+            780
+          ]
+        ]
+      }
+    }
+  },
+  "cnn": {
+    "overall": {
+      "runs": 16,
+      "windows": 2791,
+      "macro_f1": 0.9757693629845497,
+      "per_state": {
+        "idle": {
+          "precision": 0.9642470205850487,
+          "recall": 0.9758771929824561,
+          "f1-score": 0.9700272479564033,
+          "support": 912.0
+        },
+        "heat_load": {
+          "precision": 0.9855875831485588,
+          "recall": 0.9855875831485588,
+          "f1-score": 0.9855875831485588,
+          "support": 902.0
+        },
+        "forced_cooling": {
+          "precision": 0.9772256728778468,
+          "recall": 0.9662231320368475,
+          "f1-score": 0.9716932578486875,
+          "support": 977.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "idle",
+          "heat_load",
+          "forced_cooling"
+        ],
+        "rows": "true",
+        "columns": "predicted",
+        "counts": [
+          [
+            890,
+            3,
+            19
+          ],
+          [
+            10,
+            889,
+            3
+          ],
+          [
+            23,
+            10,
+            944
+          ]
+        ]
+      }
+    },
+    "near_transition": {
+      "runs": 16,
+      "windows": 510,
+      "macro_f1": 0.9198966779672167,
+      "per_state": {
+        "idle": {
+          "precision": 0.8713450292397661,
+          "recall": 0.9197530864197531,
+          "f1-score": 0.8948948948948949,
+          "support": 162.0
+        },
+        "heat_load": {
+          "precision": 0.9693251533742331,
+          "recall": 0.9404761904761905,
+          "f1-score": 0.9546827794561934,
+          "support": 168.0
+        },
+        "forced_cooling": {
+          "precision": 0.9204545454545454,
+          "recall": 0.9,
+          "f1-score": 0.9101123595505618,
+          "support": 180.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "idle",
+          "heat_load",
+          "forced_cooling"
+        ],
+        "rows": "true",
+        "columns": "predicted",
+        "counts": [
+          [
+            149,
+            1,
+            12
+          ],
+          [
+            8,
+            158,
+            2
+          ],
+          [
+            14,
+            4,
+            162
+          ]
+        ]
+      }
+    },
+    "steady": {
+      "runs": 16,
+      "windows": 2281,
+      "macro_f1": 0.9882413047546157,
+      "per_state": {
+        "idle": {
+          "precision": 0.9853723404255319,
+          "recall": 0.988,
+          "f1-score": 0.9866844207723036,
+          "support": 750.0
+        },
+        "heat_load": {
+          "precision": 0.9891745602165088,
+          "recall": 0.9959128065395095,
+          "f1-score": 0.9925322471147319,
+          "support": 734.0
+        },
+        "forced_cooling": {
+          "precision": 0.9898734177215189,
+          "recall": 0.9811794228356336,
+          "f1-score": 0.9855072463768116,
+          "support": 797.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "idle",
+          "heat_load",
+          "forced_cooling"
+        ],
+        "rows": "true",
+        "columns": "predicted",
+        "counts": [
+          [
+            741,
+            2,
+            7
+          ],
+          [
+            2,
+            731,
+            1
+          ],
+          [
+            9,
+            6,
+            782
+          ]
+        ]
+      }
+    }
+  },
+  "most_common_cnn_confusion": {
+    "true": "forced_cooling",
+    "predicted": "idle",
+    "windows": 23,
+    "near_transition_windows": 14,
+    "example_run_id": "T054",
+    "example_time_s": 37.0,
+    "example_seconds_since_change": 0.0
+  },
+  "runtime_s": 4.51
+}

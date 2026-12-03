@@ -1,0 +1,28 @@
+{
+  "mean": [
+    25.029069900512695,
+    36.71298599243164,
+    0.19329193234443665,
+    3.05977725982666
+  ],
+  "scale": [
+    5.285791873931885,
+    8.323317527770996,
+    0.11278951168060303,
+    1.905368447303772
+  ],
+  "classes": [
+    "idle",
+    "heat_load",
+    "forced_cooling"
+  ],
+  "channels": [
+    "ambient_c",
+    "equipment_c",
+    "airflow_m3_s",
+    "current_a"
+  ],
+  "sample_rate_hz": 1,
+  "window_samples": 12,
+  "hop_samples": 2
+}

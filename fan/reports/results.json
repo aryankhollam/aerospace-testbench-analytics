@@ -1,0 +1,534 @@
+{
+  "data": "synthetic",
+  "python": "3.12.4",
+  "device": "CPU",
+  "command": "python -m fan.cli all",
+  "seed": 2417,
+  "model": {
+    "framework": "TensorFlow/Keras",
+    "keras_version": "3.15.1",
+    "parameters": 118,
+    "training_data": "healthy synthetic windows"
+  },
+  "splits": {
+    "train": {
+      "runs": 24,
+      "windows": 1080
+    },
+    "validation": {
+      "runs": 16,
+      "windows": 720
+    },
+    "test": {
+      "runs": 20,
+      "windows": 900
+    }
+  },
+  "split_manifest": {
+    "data_seed": 2417,
+    "training_seed": 2417,
+    "splits": {
+      "train": [
+        "F000",
+        "F001",
+        "F002",
+        "F003",
+        "F004",
+        "F005",
+        "F006",
+        "F007",
+        "F008",
+        "F009",
+        "F010",
+        "F011",
+        "F012",
+        "F013",
+        "F014",
+        "F015",
+        "F016",
+        "F017",
+        "F018",
+        "F019",
+        "F020",
+        "F021",
+        "F022",
+        "F023"
+      ],
+      "validation": [
+        "F024",
+        "F025",
+        "F026",
+        "F027",
+        "F028",
+        "F029",
+        "F030",
+        "F031",
+        "F032",
+        "F033",
+        "F034",
+        "F035",
+        "F036",
+        "F037",
+        "F038",
+        "F039"
+      ],
+      "test": [
+        "F040",
+        "F041",
+        "F042",
+        "F043",
+        "F044",
+        "F045",
+        "F046",
+        "F047",
+        "F048",
+        "F049",
+        "F050",
+        "F051",
+        "F052",
+        "F053",
+        "F054",
+        "F055",
+        "F056",
+        "F057",
+        "F058",
+        "F059"
+      ]
+    }
+  },
+  "validation": {
+    "rms": {
+      "healthy_runs": 12,
+      "falsely_flagged": 1
+    },
+    "autoencoder": {
+      "healthy_runs": 12,
+      "falsely_flagged": 1
+    }
+  },
+  "rms": {
+    "healthy_runs": 10,
+    "anomalous_runs": 10,
+    "healthy_falsely_flagged": 1,
+    "anomalous_detected": 9,
+    "anomalous_missed": 1,
+    "anomalous_runs_with_pre_onset_alarm": 0,
+    "median_detected_delay_s": 1.3721183210000003,
+    "threshold": 0.677962896187326,
+    "runs": [
+      {
+        "run_id": "F040",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [
+          5.748046875,
+          10.99804688
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F041",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F042",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F043",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F044",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F045",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F046",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F047",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F048",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F049",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F050",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.777973559,
+        "alarm_times_s": [
+          7.748046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.9700733159999997
+      },
+      {
+        "run_id": "F051",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 6.641004843,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F052",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 4.661467715,
+        "alarm_times_s": [
+          6.248046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.5865791600000003
+      },
+      {
+        "run_id": "F053",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.287653254,
+        "alarm_times_s": [
+          6.748046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.4603936209999997
+      },
+      {
+        "run_id": "F054",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.706103099,
+        "alarm_times_s": [
+          7.248046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.541943776
+      },
+      {
+        "run_id": "F055",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 4.567222423,
+        "alarm_times_s": [
+          5.748046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.1808244520000004
+      },
+      {
+        "run_id": "F056",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 6.528351175,
+        "alarm_times_s": [
+          7.748046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.2196957
+      },
+      {
+        "run_id": "F057",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.458174391,
+        "alarm_times_s": [
+          6.248046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 0.789872484
+      },
+      {
+        "run_id": "F058",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 6.375928554,
+        "alarm_times_s": [
+          7.748046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.3721183210000003
+      },
+      {
+        "run_id": "F059",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 4.399156557,
+        "alarm_times_s": [
+          5.498046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.0988903179999996
+      }
+    ]
+  },
+  "autoencoder": {
+    "healthy_runs": 10,
+    "anomalous_runs": 10,
+    "healthy_falsely_flagged": 1,
+    "anomalous_detected": 8,
+    "anomalous_missed": 2,
+    "anomalous_runs_with_pre_onset_alarm": 0,
+    "median_detected_delay_s": 1.3252600760000002,
+    "threshold": 1.3073875904083252,
+    "runs": [
+      {
+        "run_id": "F040",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F041",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F042",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F043",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F044",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F045",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [
+          1.498046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F046",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F047",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F048",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F049",
+        "condition": "healthy",
+        "windows": 45,
+        "onset_s": null,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F050",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.777973559,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F051",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 6.641004843,
+        "alarm_times_s": [],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": null
+      },
+      {
+        "run_id": "F052",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 4.661467715,
+        "alarm_times_s": [
+          6.248046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.5865791600000003
+      },
+      {
+        "run_id": "F053",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.287653254,
+        "alarm_times_s": [
+          6.748046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.4603936209999997
+      },
+      {
+        "run_id": "F054",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.706103099,
+        "alarm_times_s": [
+          7.248046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.541943776
+      },
+      {
+        "run_id": "F055",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 4.567222423,
+        "alarm_times_s": [
+          5.998046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.4308244520000004
+      },
+      {
+        "run_id": "F056",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 6.528351175,
+        "alarm_times_s": [
+          7.748046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.2196957
+      },
+      {
+        "run_id": "F057",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 5.458174391,
+        "alarm_times_s": [
+          6.498046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.039872484
+      },
+      {
+        "run_id": "F058",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 6.375928554,
+        "alarm_times_s": [
+          7.498046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 1.1221183210000003
+      },
+      {
+        "run_id": "F059",
+        "condition": "injected",
+        "windows": 45,
+        "onset_s": 4.399156557,
+        "alarm_times_s": [
+          5.248046875
+        ],
+        "pre_onset_alarms": 0,
+        "detection_delay_s": 0.8488903179999996
+      }
+    ]
+  },
+  "plotted_run": "F052",
+  "runtime_s": 16.58
+}

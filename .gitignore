@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.env
+fan/data/
+thermal/data/
+fan/predictions.csv
+thermal/predictions.csv
+
